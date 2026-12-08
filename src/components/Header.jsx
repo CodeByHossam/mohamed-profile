@@ -3,7 +3,6 @@ import { FileText, Mail, Phone, Printer, Award, Car, Truck, Cog, Wrench } from '
 import { gsap } from 'gsap';
 import { profile } from '../data/data.js';
 import DownloadButton from './DownloadButton.jsx';
-import AutoArtwork from './AutoArtwork.jsx';
 
 const link = 'underline-offset-2 hover:text-teal-200 hover:underline focus-visible:outline focus-visible:outline-2 focus-visible:outline-teal-300 rounded-sm transition';
 
@@ -21,7 +20,7 @@ export default function Header() {
       gsap.from('.hero-photo', { scale: 0.96, opacity: 0, duration: 1, ease: 'power2.out', delay: 0.2 });
       gsap.from('.aw-car', { x: 40, opacity: 0, duration: 1.1, ease: 'power2.out', delay: 0.35 });
       gsap.from('.aw-speed path', { scaleX: 0, transformOrigin: 'left center', opacity: 0, duration: 0.8, stagger: 0.08, ease: 'power2.out', delay: 0.45 });
-      gsap.to('.aw-gear', { rotation: 360, svgOrigin: '470 150', duration: 18, repeat: -1, ease: 'none' });
+      gsap.to('.aw-gear', { rotation: 360, transformOrigin: '50% 50%', duration: 18, repeat: -1, ease: 'none' });
       gsap.to('.aw-gear-sm', { rotation: -360, svgOrigin: '548 232', duration: 12, repeat: -1, ease: 'none' });
       gsap.to('.aw-disc', { rotation: 360, svgOrigin: '96 150', duration: 22, repeat: -1, ease: 'none' });
       gsap.to('.aw-car', { y: -4, duration: 2.4, repeat: -1, yoyo: true, ease: 'sine.inOut' });
@@ -35,13 +34,6 @@ export default function Header() {
         <div className="absolute -top-24 -left-24 h-72 w-72 rounded-full bg-teal-400/20 blur-3xl" />
         <div className="absolute top-1/2 right-0 h-80 w-80 -translate-y-1/2 rounded-full bg-indigo-500/25 blur-3xl" />
         <div className="absolute inset-0 opacity-[0.07]" style={{ backgroundImage: 'linear-gradient(rgba(255,255,255,.6) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,.6) 1px, transparent 1px)', backgroundSize: '36px 36px' }} />
-        <div className="absolute inset-y-0 right-0 hidden w-[58%] lg:block">
-          <AutoArtwork className="absolute -right-8 bottom-0 h-full w-full opacity-70" />
-          <div className="absolute inset-0 bg-gradient-to-r from-slate-950 via-slate-950/70 to-transparent" />
-        </div>
-        <div className="absolute bottom-3 right-4 w-72 opacity-30 sm:w-96 lg:hidden">
-          <AutoArtwork className="h-auto w-full" />
-        </div>
       </div>
 
       <div className="relative flex flex-col-reverse items-center gap-8 p-6 sm:p-10 lg:flex-row lg:items-start lg:justify-between print:flex-row print:items-start print:justify-between print:gap-6 print:p-0 print:pb-4">
@@ -116,7 +108,7 @@ export default function Header() {
           <div className="hero-copy mt-6 flex items-center justify-center gap-4 text-slate-400 lg:justify-start print:hidden" aria-label="Automotive focus">
             <span className="flex items-center gap-2 text-xs tracking-wide uppercase"><Wrench className="h-4 w-4 text-teal-300/80" aria-hidden="true" />Genuine parts</span>
             <span className="h-1 w-1 rounded-full bg-slate-500" aria-hidden="true" />
-            <span className="flex items-center gap-2 text-xs tracking-wide uppercase"><Cog className="h-4 w-4 text-teal-300/80" aria-hidden="true" />Sales &amp; support</span>
+            <span className="flex items-center gap-2 text-xs tracking-wide uppercase"><Cog className="aw-gear h-4 w-4 text-teal-300/80" aria-hidden="true" />Sales &amp; support</span>
           </div>
         </div>
 
@@ -129,10 +121,7 @@ export default function Header() {
               alt={`Portrait of ${profile.name}`}
               className="relative h-56 w-44 rounded-[1.25rem] border-4 border-white/10 object-cover object-top shadow-2xl shadow-black/30 sm:h-72 sm:w-52 print:h-36 print:w-28 print:rounded-lg print:border-slate-200 print:shadow-none"
             />
-          </div>
-          <div className="mx-auto mt-3 w-max rounded-xl border border-white/10 bg-slate-900/85 px-4 py-2 text-center backdrop-blur-sm print:hidden">
-            <p className="text-[11px] font-semibold uppercase tracking-wider text-teal-200">Sales Executive</p>
-            <p className="text-xs text-slate-300">Cars &amp; Heavy Vehicles</p>
+
           </div>
         </div>
       </div>

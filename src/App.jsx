@@ -30,11 +30,11 @@ export default function App() {
           </Section>
 
           <div className="grid gap-6 lg:grid-cols-2 print:grid-cols-2 print:gap-4">
-            <Section id="technical" title="Technical Skills" icon={Wrench} delay={220} className="h-full">
+            <Section id="technical" title="Technical Skills" icon={Wrench} delay={220} className="h-full" titleEffect="slide">
               <SkillGroups groups={technicalSkills} />
             </Section>
 
-            <Section id="personal" title="Personal Skills" icon={User} delay={260} className="h-full">
+            <Section id="personal" title="Personal Skills" icon={User} delay={260} className="h-full" titleEffect="slide">
               <ul className="grid gap-3 sm:grid-cols-2 print:block print:space-y-1">
                 {personalSkills.map((skill) => (
                   <li key={skill} className="flex items-start gap-2 text-sm text-slate-700">
@@ -47,7 +47,7 @@ export default function App() {
           </div>
 
           <div className="grid gap-6 md:grid-cols-3 print:grid-cols-3 print:gap-4">
-            <Section id="education" title="Education" icon={GraduationCap} delay={300} className="h-full">
+            <Section id="education" title="Education" icon={GraduationCap} delay={300} className="h-full" titleEffect="slide">
               <h3 className="font-semibold text-slate-900">{education.degree}</h3>
               <p className="mt-1 text-sm text-slate-700">{education.school}</p>
               <p className="mt-2 inline-flex rounded-full bg-slate-100 px-2.5 py-1 text-xs font-medium text-slate-600 print:rounded-none print:bg-transparent print:p-0">
@@ -55,7 +55,7 @@ export default function App() {
               </p>
             </Section>
 
-            <Section id="certifications" title="Certifications" icon={Award} delay={340} className="h-full">
+            <Section id="certifications" title="Certifications" icon={Award} delay={340} className="h-full" titleEffect="slide">
               <ul className="space-y-3 text-sm text-slate-700">
                 {certifications.map((cert) => (
                   <li key={cert} className="flex items-start gap-2">
@@ -68,7 +68,7 @@ export default function App() {
               </ul>
             </Section>
 
-            <Section id="languages" title="Languages" icon={Languages} delay={380} className="h-full">
+            <Section id="languages" title="Languages" icon={Languages} delay={380} className="h-full" titleEffect="slide">
               <ul className="space-y-4">
                 {languages.map((lang, i) => (
                   <li key={lang.name}>
@@ -94,7 +94,7 @@ export default function App() {
           <div className="flex flex-col gap-5 sm:flex-row sm:items-start sm:justify-between">
             <div>
               <p className="text-lg font-semibold tracking-tight text-white print:text-slate-900">{profile.name}</p>
-              <p className="mt-1 text-sm font-medium text-slate-200 print:text-slate-700">Automotive Sales Executive &bull; Cars, Heavy Vehicles &amp; Spare Parts</p>
+              <p className="mt-1 text-sm font-medium text-slate-200 print:text-slate-700">Automotive Sales Executive &bull; Customer Relations &amp; Sales Operations</p>
               <p className="mt-3 text-sm leading-6 text-slate-300 print:text-slate-700">
                 <a className="underline decoration-slate-500 underline-offset-2 hover:text-white hover:decoration-teal-300" href={`mailto:${profile.email}`}>{profile.email}</a>
                 <span className="mx-2 text-slate-500" aria-hidden="true">|</span>

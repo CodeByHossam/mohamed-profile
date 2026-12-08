@@ -20,21 +20,21 @@ export default function AutoArtwork({ className = '' }) {
         <path d="M52 252L100 252" stroke="#5eead4" strokeOpacity="0.14" strokeWidth="1" strokeLinecap="round" />
       </g>
 
-      <g className="aw-car" opacity="0.95">
-        <path d="M120 292L150 248C156 240 166 228 186 224L286 214C302 212 314 218 328 232L372 276L438 286C454 288 466 298 472 314L478 334H442C438 314 422 300 402 300C382 300 366 314 362 334H236C232 314 216 300 196 300C176 300 160 314 156 334H120V292Z" fill="url(#aw-fill)" stroke="url(#aw-stroke)" strokeWidth="1.8" strokeLinejoin="round" />
-        <path d="M214 228L286 222C298 220 308 224 318 236L344 266H184L204 238C208 232 210 230 214 228Z" fill="rgba(94,234,212,0.06)" stroke="url(#aw-stroke)" strokeWidth="1.2" />
-        <line x1="268" y1="222" x2="260" y2="268" stroke="#5eead4" strokeOpacity="0.35" strokeWidth="1" />
-        <path d="M150 286H470" stroke="#5eead4" strokeOpacity="0.2" strokeWidth="1" />
-        <path d="M126 302H146" stroke="#818cf8" strokeOpacity="0.5" strokeWidth="1.2" strokeLinecap="round" />
-        <circle cx="196" cy="334" r="30" fill="#0f172a" fillOpacity="0.35" stroke="url(#aw-stroke)" strokeWidth="1.8" />
-        <circle className="aw-wheel" cx="196" cy="334" r="20" stroke="#5eead4" strokeOpacity="0.45" strokeWidth="1" />
-        <circle cx="196" cy="334" r="5" fill="#5eead4" fillOpacity="0.7" />
-        <path d="M196 314V354M176 334H216M182 320L210 348M210 320L182 348" stroke="#5eead4" strokeOpacity="0.25" strokeWidth="1" />
-        <circle cx="402" cy="334" r="30" fill="#0f172a" fillOpacity="0.35" stroke="url(#aw-stroke)" strokeWidth="1.8" />
-        <circle className="aw-wheel" cx="402" cy="334" r="20" stroke="#5eead4" strokeOpacity="0.45" strokeWidth="1" />
-        <circle cx="402" cy="334" r="5" fill="#5eead4" fillOpacity="0.7" />
-        <path d="M402 314V354M382 334H422M388 320L416 348M416 320L388 348" stroke="#5eead4" strokeOpacity="0.25" strokeWidth="1" />
-        <path d="M448 294L472 298L476 314L452 312Z" fill="#fde68a" fillOpacity="0.25" stroke="#fde68a" strokeOpacity="0.55" strokeWidth="1" />
+      <g className="aw-car" opacity="1">
+        <path d="M120 292L150 248C156 240 166 228 186 224L286 214C302 212 314 218 328 232L372 276L438 286C454 288 466 298 472 314L478 334H442C438 314 422 300 402 300C382 300 366 314 362 334H236C232 314 216 300 196 300C176 300 160 314 156 334H120V292Z" fill="rgba(15,23,42,0.28)" stroke="#7dd3c7" strokeWidth="2.4" strokeLinejoin="round" />
+        <path d="M214 228L286 222C298 220 308 224 318 236L344 266H184L204 238C208 232 210 230 214 228Z" fill="rgba(94,234,212,0.10)" stroke="#99f6e4" strokeOpacity="0.75" strokeWidth="1.5" />
+        <line x1="268" y1="222" x2="260" y2="268" stroke="#99f6e4" strokeOpacity="0.55" strokeWidth="1.2" />
+        <path d="M150 286H470" stroke="#5eead4" strokeOpacity="0.35" strokeWidth="1.2" />
+        <path d="M126 302H146" stroke="#a5b4fc" strokeOpacity="0.8" strokeWidth="1.6" strokeLinecap="round" />
+        <circle cx="196" cy="334" r="30" fill="#0f172a" fillOpacity="0.45" stroke="#7dd3c7" strokeWidth="2.2" />
+        <circle className="aw-wheel" cx="196" cy="334" r="20" stroke="#99f6e4" strokeOpacity="0.75" strokeWidth="1.4" />
+        <circle cx="196" cy="334" r="5" fill="#99f6e4" fillOpacity="0.9" />
+        <path d="M196 314V354M176 334H216M182 320L210 348M210 320L182 348" stroke="#5eead4" strokeOpacity="0.4" strokeWidth="1.1" />
+        <circle cx="402" cy="334" r="30" fill="#0f172a" fillOpacity="0.45" stroke="#7dd3c7" strokeWidth="2.2" />
+        <circle className="aw-wheel" cx="402" cy="334" r="20" stroke="#99f6e4" strokeOpacity="0.75" strokeWidth="1.4" />
+        <circle cx="402" cy="334" r="5" fill="#99f6e4" fillOpacity="0.9" />
+        <path d="M402 314V354M382 334H422M388 320L416 348M416 320L388 348" stroke="#5eead4" strokeOpacity="0.4" strokeWidth="1.1" />
+        <path d="M448 294L472 298L476 314L452 312Z" fill="#fde68a" fillOpacity="0.4" stroke="#fde68a" strokeOpacity="0.8" strokeWidth="1.2" />
       </g>
 
       <g className="aw-gear" transform="translate(470 150)">
@@ -77,10 +77,7 @@ export default function AutoArtwork({ className = '' }) {
         </g>
       ))}
 
-      <g transform="translate(388 78)" opacity="0.8">
-        <rect x="0" y="0" width="164" height="34" rx="6" stroke="#5eead4" strokeOpacity="0.3" fill="rgba(15,23,42,0.35)" />
-        <text x="14" y="21" fontFamily="ui-sans-serif, system-ui" fontSize="9.5" fontWeight="700" letterSpacing="1.8" fill="#99f6e4">CARS / TRUCKS / SPARE PARTS</text>
-      </g>
+      {/* Label removed to avoid text showing behind the portrait; chips in the hero already communicate this. */}
     </svg>
   );
 }
