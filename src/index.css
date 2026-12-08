@@ -2,9 +2,30 @@
 @tailwind components;
 @tailwind utilities;
 
+@layer utilities {
+  .bg-dot-pattern {
+    background-image: radial-gradient(circle at 1px 1px, rgb(148 163 184 / 0.18) 1px, transparent 0);
+    background-size: 28px 28px;
+  }
+}
+
 /* Minor tweaks for printing */
 @page { size: A4; margin: 12mm; }
 @media print {
   html { font-size: 12px; }
-  body { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  body {
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+    background: #fff !important;
+  }
+  /* Ensure scroll-reveal content is never hidden in print/PDF (Firefox included). */
+  [data-reveal] {
+    opacity: 1 !important;
+    transform: none !important;
+    animation: none !important;
+  }
+  .print-flat {
+    box-shadow: none !important;
+    transform: none !important;
+  }
 }
