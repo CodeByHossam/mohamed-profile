@@ -1,0 +1,10 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Minor tweaks for printing */
+@page { size: A4; margin: 12mm; }
+@media print {
+  html { font-size: 12px; }
+  body { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+}
